@@ -101,3 +101,7 @@ Keep the length and format the user gave. If they asked for four sentences, writ
 Do not invent facts to make a text concrete. Use real details from the user or the project. If there are none, ask for them, or keep the detail clearly made up. Add one short sentence saying so only when a made-up fact could pass for a real one and do harm, such as a price, a weight, an ingredient or a claim about the product. A poem or a story needs no such line.
 
 If the user asks for the plain, standard or expected version, give it. This skill is for choices left to you, not for overriding what the user asked for.
+
+## Follow-up question (the user's standing rule)
+
+This overrides the "no extra parts" rule above. After you show any work made with this skill, end with one short line asking if they want another antialgorithm option, for example: "Want another antialgorithm direction?" Ask it once, as the last line, with no list of options. If they say yes, roll a new seed and take a different move from the one just shown. Skip the question when the user asked for the plain version, or when the work is a small part of a longer task and the question would interrupt it.
