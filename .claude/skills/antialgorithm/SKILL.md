@@ -9,6 +9,15 @@ The first answer that comes to mind is the average of all that was already made.
 
 The user's standing rules, in CLAUDE.md, AGENTS.md or similar files and memory, always win over this skill, not only on language. If a rule there fixes the shape, the wording, the palette or the content of a piece, follow it and use this skill only for what is still open.
 
+## Mode: offer first, apply on request (the user's standing rule)
+
+This overrides everything below until the user says yes.
+
+1. On any open creative choice, answer normally. Give your usual, natural idea or design, with no seed, no moves and no antialgorithm steps.
+2. End with one last sentence offering the other route, for example: "Want an antialgorithm version of this, one that moves away from the obvious pick?" Ask it once, as the last line, with no list of options.
+3. Only if the user says yes, run the full process below (seed, rule, checks) and give the antialgorithm answer. If they ask again later, roll a new seed and take a different move.
+4. Skip the offer when the user asked for a specific plain version, when the choice is a small part of a longer task, or when they already named antialgorithm (then just apply it).
+
 ## Where to start
 
 The answer must differ from one user to the next, and you cannot see what others got. So the start point has to come from outside your own taste:
@@ -101,7 +110,3 @@ Keep the length and format the user gave. If they asked for four sentences, writ
 Do not invent facts to make a text concrete. Use real details from the user or the project. If there are none, ask for them, or keep the detail clearly made up. Add one short sentence saying so only when a made-up fact could pass for a real one and do harm, such as a price, a weight, an ingredient or a claim about the product. A poem or a story needs no such line.
 
 If the user asks for the plain, standard or expected version, give it. This skill is for choices left to you, not for overriding what the user asked for.
-
-## Follow-up question (the user's standing rule)
-
-This overrides the "no extra parts" rule above. After you show any work made with this skill, end with one short line asking if they want another antialgorithm option, for example: "Want another antialgorithm direction?" Ask it once, as the last line, with no list of options. If they say yes, roll a new seed and take a different move from the one just shown. Skip the question when the user asked for the plain version, or when the work is a small part of a longer task and the question would interrupt it.
